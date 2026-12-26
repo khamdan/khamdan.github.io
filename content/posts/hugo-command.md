@@ -7,8 +7,9 @@ draft: false
 ### start hugo server
 ``` bash
 hugo server -D
-```
 
+hugo server --buildDrafts 
+```
 
 ### new post
 ```bash
